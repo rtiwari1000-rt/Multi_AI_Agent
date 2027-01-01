@@ -5,15 +5,20 @@ OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL = "qwen3:4b-instruct"
 
 
-# Function 1: Generate test cases
-def generate_test_cases(requirement):
+# Function 1: Generate test cases using RAG knowledge
+def generate_test_cases(requirement, qa_knowledge):
 
     prompt = f"""
     You are an experienced QA Test Planner.
 
-    Generate 3 test scenarios for this requirement:
-
+    Original Requirement:
     {requirement}
+
+    Relevant QA Knowledge retrieved from ChromaDB:
+    {qa_knowledge}
+
+    Use the requirement and relevant QA knowledge
+    to generate 3 test scenarios.
 
     For each scenario provide:
     1. Test Case ID
@@ -39,8 +44,8 @@ def generate_test_cases(requirement):
     return response.json()["message"]["content"]
 
 
-# Function 2: Improve test cases using reviewer feedback
-def improve_test_cases(requirement, test_cases, feedback):
+# Function 2: Improve test cases using reviewer feedback and RAG knowledge
+def improve_test_cases(requirement, test_cases, feedback, qa_knowledge):
 
     prompt = f"""
     You are an experienced QA Test Planner.
@@ -48,13 +53,16 @@ def improve_test_cases(requirement, test_cases, feedback):
     Original Requirement:
     {requirement}
 
+    Relevant QA Knowledge retrieved from ChromaDB:
+    {qa_knowledge}
+
     Previously Generated Test Cases:
     {test_cases}
 
     Reviewer Feedback:
     {feedback}
 
-    Improve the test cases based on the feedback.
+    Improve the test cases based on the feedback and relevant QA knowledge.
 
     Add missing scenarios, correct issues and remove duplicates.
 

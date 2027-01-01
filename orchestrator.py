@@ -1,26 +1,46 @@
 
+import requests
+
 from agents.planner import generate_test_cases, improve_test_cases
 from agents.reviewer import review_test_cases
+from rag.rag_pipeline import retrieve_qa_knowledge
 
 
 def run_qa_agents(requirement):
 
+    # Step 1: Retrieve relevant QA knowledge
+    print("\n========== RAG KNOWLEDGE RETRIEVAL ==========")
+
+    qa_knowledge = retrieve_qa_knowledge(requirement)
+
+    print(qa_knowledge)
+
+    # Step 2: Planner generates test cases
     print("\n========== PLANNER AGENT ==========")
 
-    test_cases = generate_test_cases(requirement)
+    test_cases = generate_test_cases(
+        requirement,
+        qa_knowledge
+    )
+
     print(test_cases)
 
-    # Maximum number of review cycles
+    # Step 3: Review and improve test cases
     MAX_REVIEW_CYCLES = 2
 
     for cycle in range(1, MAX_REVIEW_CYCLES + 1):
 
         print(f"\n========== REVIEW CYCLE {cycle} ==========")
 
-        feedback = review_test_cases(requirement, test_cases)
+        feedback = review_test_cases(
+            requirement,
+            test_cases,
+            qa_knowledge
+        )
+
         print(feedback)
 
-        # Ask AI to decide whether improvements are required
+        # Step 4: Ask AI whether improvement is required
         decision_prompt = f"""
         Review the following QA review feedback:
 
@@ -32,8 +52,6 @@ def run_qa_agents(requirement):
         Reply with only one word:
         IMPROVE or ACCEPT
         """
-
-        import requests
 
         response = requests.post(
             "http://localhost:11434/api/chat",
@@ -53,7 +71,7 @@ def run_qa_agents(requirement):
 
         print("\nORCHESTRATOR DECISION:", decision)
 
-        if "ACCEPT" in decision:
+        if decision == "ACCEPT":
             print("\nTest cases accepted. Workflow completed.")
             break
 
@@ -66,10 +84,11 @@ def run_qa_agents(requirement):
         test_cases = improve_test_cases(
             requirement,
             test_cases,
-            feedback
+            feedback,
+            qa_knowledge
         )
 
         print("\n========== IMPROVED TEST CASES ==========")
         print(test_cases)
 
-    return test_cases
+    return test_cases, feedback
