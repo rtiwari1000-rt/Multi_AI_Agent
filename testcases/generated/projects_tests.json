@@ -1,0 +1,192 @@
+{
+    "module": "Projects",
+    "test_cases": [
+        {
+            "test_case_id": "TC_MODULE_001",
+            "scenario": "Verify navigation to Projects module from dashboard",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "User has access to the Dashboard"
+            ],
+            "steps": [
+                "Navigate to the Dashboard page",
+                "Click on the 'Projects' button in the navigation menu"
+            ],
+            "expected_result": "User is redirected to the Projects module page at https://xeye-prod.ecxrnd.com/gold-loan/project",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_002",
+            "scenario": "Verify presence of search input field for project filtering",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Locate the input field with placeholder 'Search projects...'"
+            ],
+            "expected_result": "Search input field is visible and has the correct placeholder text",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_003",
+            "scenario": "Verify project table headers are correctly displayed",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Inspect the table headers in the project table"
+            ],
+            "expected_result": "Table headers are displayed as: Sr. No., Project Name, Project Code, Description, Action",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_004",
+            "scenario": "Verify project table displays at least 5 rows",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Count the number of rows in the project table"
+            ],
+            "expected_result": "The table contains at least 5 rows of project data",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_005",
+            "scenario": "Verify navigation to Gold Loan module via external link",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Click on the external link with href 'https://xeye-prod.ecxrnd.com/gold-loan'"
+            ],
+            "expected_result": "User is redirected to the Gold Loan module page at https://xeye-prod.ecxrnd.com/gold-loan",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_006",
+            "scenario": "Verify visibility of 'Add New Project' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Check for the presence of the 'Add New Project' button"
+            ],
+            "expected_result": "The 'Add New Project' button is visible on the page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_007",
+            "scenario": "Verify button text and label consistency",
+            "test_type": "Negative",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Inspect the text of all buttons including 'Dashboard', 'SOC', 'Staff Management', etc."
+            ],
+            "expected_result": "All button texts are correctly labeled and match the expected values (e.g., 'Dashboard', 'Projects', etc.)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_008",
+            "scenario": "Verify empty state handling when no projects are present",
+            "test_type": "Boundary",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded with no data"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Check if any project data is present in the table"
+            ],
+            "expected_result": "A clear message or UI element indicates that no projects are available",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_009",
+            "scenario": "Verify that 'Action' column exists in project table",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Confirm the presence of a column labeled 'Action' in the project table"
+            ],
+            "expected_result": "The 'Action' column is present and visible in the table",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_010",
+            "scenario": "Verify that '1' and '10' are not actionable elements",
+            "test_type": "Negative",
+            "priority": "Low",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Inspect elements with text '1' and '10'"
+            ],
+            "expected_result": "Elements with text '1' and '10' are not interactive buttons or links",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_011",
+            "scenario": "Verify that the 'superadmin@evolvecortex.com Super Admin s' element is not actionable",
+            "test_type": "Negative",
+            "priority": "Low",
+            "preconditions": [
+                "User is logged in",
+                "Projects module is loaded"
+            ],
+            "steps": [
+                "Load the Projects module page",
+                "Inspect the text 'superadmin@evolvecortex.com Super Admin s'"
+            ],
+            "expected_result": "The element is not a clickable button or link and does not trigger any action",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        }
+    ]
+}

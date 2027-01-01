@@ -1,0 +1,174 @@
+{
+    "module": "Temporary Staff Request",
+    "test_cases": [
+        {
+            "test_case_id": "TC_MODULE_001",
+            "scenario": "Verify navigation to Temporary Staff Request page",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "User has access to the navigation menu"
+            ],
+            "steps": [
+                "Navigate to the application root URL: https://xeye-prod.ecxrnd.com/gold-loan",
+                "Click on the 'Temporary Staff request' button in the navigation menu"
+            ],
+            "expected_result": "User should be redirected to the Temporary Staff Request module page at https://xeye-prod.ecxrnd.com/gold-loan/temporary-staff-request",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_002",
+            "scenario": "Verify search functionality in user list",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Temporary Staff Request module is accessible"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Enter a valid user name or email in the 'Search User' input field",
+                "Press Enter or click outside the input field to trigger search"
+            ],
+            "expected_result": "The table should update to show matching user records based on the search input",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_003",
+            "scenario": "Verify empty state of user table",
+            "test_type": "Negative",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "No user data is present in the temporary staff request list"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Perform a search with an invalid or non-existent user name"
+            ],
+            "expected_result": "The table should display a message indicating no results found or show an empty state",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_004",
+            "scenario": "Verify table header visibility and structure",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Temporary Staff Request module is accessible"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Inspect the table headers"
+            ],
+            "expected_result": "The table headers should be visible and match the expected values: 'Sr. No.', 'Name', 'Role', 'Project', 'Email', 'Mobile Number', 'Status'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_005",
+            "scenario": "Verify presence of navigation links",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Inspect the links in the navigation menu"
+            ],
+            "expected_result": "Two links should be present, both pointing to https://xeye-prod.ecxrnd.com/gold-loan",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_006",
+            "scenario": "Verify input field placeholder text",
+            "test_type": "Positive",
+            "priority": "Low",
+            "preconditions": [
+                "User is logged in",
+                "Temporary Staff Request module is accessible"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Locate the 'Search User' input field"
+            ],
+            "expected_result": "The input field should have the placeholder text 'Search User'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_007",
+            "scenario": "Verify button text and visibility",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Inspect the navigation buttons"
+            ],
+            "expected_result": "The 'Temporary Staff request' button should be visible and correctly labeled",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_008",
+            "scenario": "Verify button click behavior (navigation)",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Temporary Staff Request module is accessible"
+            ],
+            "steps": [
+                "Navigate to the application root",
+                "Click on the 'Temporary Staff request' button"
+            ],
+            "expected_result": "The application should navigate to the Temporary Staff Request module page without errors",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_009",
+            "scenario": "Verify table row count and data presence",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "At least one temporary staff record exists in the system"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Verify the table row count"
+            ],
+            "expected_result": "The table should show at least one row with data for 'Sr. No.', 'Name', 'Role', 'Project', 'Email', 'Mobile Number', and 'Status'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_010",
+            "scenario": "Verify status column visibility",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Temporary Staff Request module is accessible"
+            ],
+            "steps": [
+                "Navigate to the Temporary Staff Request module",
+                "Inspect the table column headers"
+            ],
+            "expected_result": "The 'Status' column should be visible and present in the table headers",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        }
+    ]
+}

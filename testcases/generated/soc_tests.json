@@ -1,0 +1,197 @@
+{
+    "module": "SOC",
+    "test_cases": [
+        {
+            "test_case_id": "TC_MODULE_001",
+            "scenario": "Verify presence of 'Live Alerts' heading",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxr-nd.com/gold-loan/soc/video-wall",
+                "Inspect the page header section for the presence of a heading with text 'Live Alerts'"
+            ],
+            "expected_result": "The heading 'Live Alerts' is displayed on the page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_002",
+            "scenario": "Verify navigation to Home page via 'Home' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Home' button in the navigation bar"
+            ],
+            "expected_result": "The user is redirected to the Gold Loan homepage (https://xeye-prod.ecxrnd.com/gold-loan)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_003",
+            "scenario": "Verify navigation to Vault Operation Tracking via button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Vault Operation Tracking' button"
+            ],
+            "expected_result": "The user is navigated to the Vault Operation Tracking page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_004",
+            "scenario": "Verify navigation to Alert page via 'Alert' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Alert' button"
+            ],
+            "expected_result": "The user is navigated to the Alert page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_005",
+            "scenario": "Verify navigation to Vault Alert page via 'Vault Alert' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Vault Alert' button"
+            ],
+            "expected_result": "The user is navigated to the Vault Alert page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_006",
+            "scenario": "Verify email address display in navigation",
+            "test_type": "Positive",
+            "priority": "Low",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Inspect the navigation section for the text 'superadmin@evolvecortex.com Super Admin s'"
+            ],
+            "expected_result": "The email address 'superadmin@evolvecortex.com' and the label 'Super Admin s' are displayed in the navigation",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_007",
+            "scenario": "Verify navigation to Full View via 'Full View' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Full View' button"
+            ],
+            "expected_result": "The user is navigated to the Full View mode of the video wall",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_008",
+            "scenario": "Verify navigation to Tabular View via 'Tabular View' button",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the 'Tabular View' button"
+            ],
+            "expected_result": "The user is navigated to the Tabular View mode of the video wall",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_009",
+            "scenario": "Verify external link navigation to Gold Loan homepage",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the empty link with href 'https://xeye-prod.ecxrnd.com/gold-loan'"
+            ],
+            "expected_result": "The user is redirected to the Gold Loan homepage (https://xeye-prod.ecxrnd.com/gold-loan)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_010",
+            "scenario": "Verify that all navigation buttons are present and clickable",
+            "test_type": "UI",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Verify that all buttons in the navigation bar (Home, Vault Operation Tracking, Alert, Vault Alert, Full View, Tabular View) are present and visible"
+            ],
+            "expected_result": "All navigation buttons are visible and present on the page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_011",
+            "scenario": "Verify that the 'superadmin@evolvecortex.com Super Admin s' text is correctly rendered",
+            "test_type": "UI",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Inspect the text element with value 'superadmin@evolvecortex.com Super Admin s'"
+            ],
+            "expected_result": "The text is rendered as 'superadmin@evolvecortex.com Super Admin s' without truncation or formatting errors",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_012",
+            "scenario": "Verify that clicking an empty navigation item does not cause errors",
+            "test_type": "Negative",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+                "Click on the empty navigation item (text is empty)"
+            ],
+            "expected_result": "No error or crash occurs; the page remains stable or redirects to the current page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        }
+    ]
+}

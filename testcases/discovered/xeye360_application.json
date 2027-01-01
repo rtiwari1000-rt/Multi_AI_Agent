@@ -1,0 +1,277 @@
+[
+  {
+    "module": "Dashboard",
+    "url": "https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+    "title": "Gold Vault",
+    "discovered_at": "2027-01-01T16:46:24.116753",
+    "elements": {
+      "headings": [
+        "Dashboard",
+        "5",
+        "25",
+        "7",
+        "2",
+        "13",
+        "0",
+        "Activity Logs"
+      ],
+      "buttons": [
+        "Dashboard",
+        "Projects",
+        "SOC",
+        "Staff Management",
+        "Activity Log",
+        "SOP Execution",
+        "Role Management",
+        "Temporary Staff request",
+        "superadmin@evolvecortex.com\nSuper Admin\ns"
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        },
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        }
+      ],
+      "inputs": [],
+      "dropdowns": [],
+      "tables": [
+        {
+          "headers": [
+            "Project",
+            "Name",
+            "Site",
+            "Gate",
+            "Access Reason",
+            "Activity",
+            "Date & time",
+            "Granted"
+          ],
+          "row_count": 1
+        }
+      ]
+    }
+  },
+  {
+    "module": "Projects",
+    "url": "https://xeye-prod.ecxrnd.com/gold-loan/project",
+    "title": "Gold Vault",
+    "discovered_at": "2027-01-01T16:46:25.441724",
+    "elements": {
+      "headings": [],
+      "buttons": [
+        "Dashboard",
+        "Projects",
+        "SOC",
+        "Staff Management",
+        "Activity Log",
+        "SOP Execution",
+        "Role Management",
+        "Temporary Staff request",
+        "superadmin@evolvecortex.com\nSuper Admin\ns",
+        "Add New Project",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "1",
+        "",
+        "10"
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        },
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search projects...",
+          "label": "",
+          "name": ""
+        }
+      ],
+      "dropdowns": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No.",
+            "Project Name",
+            "Project Code",
+            "Description",
+            "Action"
+          ],
+          "row_count": 5
+        }
+      ]
+    }
+  },
+  {
+    "module": "SOC",
+    "url": "https://xeye-prod.ecxrnd.com/gold-loan/soc/video-wall",
+    "title": "Gold Vault",
+    "discovered_at": "2027-01-01T16:46:26.743667",
+    "elements": {
+      "headings": [
+        "Live Alerts"
+      ],
+      "buttons": [
+        "Home",
+        "Vault Operation Tracking",
+        "Alert",
+        "Vault Alert",
+        "superadmin@evolvecortex.com\nSuper Admin\ns",
+        "Full View",
+        "Tabular View",
+        ""
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        }
+      ],
+      "inputs": [],
+      "dropdowns": [],
+      "tables": []
+    }
+  },
+  {
+    "module": "Role Management",
+    "url": "https://xeye-prod.ecxrnd.com/gold-loan/role-management",
+    "title": "Gold Vault",
+    "discovered_at": "2027-01-01T16:46:28.056183",
+    "elements": {
+      "headings": [],
+      "buttons": [
+        "Dashboard",
+        "Projects",
+        "SOC",
+        "Staff Management",
+        "Activity Log",
+        "SOP Execution",
+        "Role Management",
+        "Temporary Staff request",
+        "superadmin@evolvecortex.com\nSuper Admin\ns",
+        "Add New Role",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "1",
+        "",
+        "10"
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        },
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search roles...",
+          "label": "",
+          "name": ""
+        }
+      ],
+      "dropdowns": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No.",
+            "Role Name",
+            "description",
+            "Status",
+            "Action"
+          ],
+          "row_count": 5
+        }
+      ]
+    }
+  },
+  {
+    "module": "Temporary Staff Request",
+    "url": "https://xeye-prod.ecxrnd.com/gold-loan/temporary-staff-request",
+    "title": "Gold Vault",
+    "discovered_at": "2027-01-01T16:46:29.379677",
+    "elements": {
+      "headings": [],
+      "buttons": [
+        "Dashboard",
+        "Projects",
+        "SOC",
+        "Staff Management",
+        "Activity Log",
+        "SOP Execution",
+        "Role Management",
+        "Temporary Staff request",
+        "superadmin@evolvecortex.com\nSuper Admin\ns",
+        "",
+        "1",
+        "",
+        "10"
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        },
+        {
+          "text": "",
+          "href": "https://xeye-prod.ecxrnd.com/gold-loan"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search User",
+          "label": "",
+          "name": ""
+        }
+      ],
+      "dropdowns": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No.",
+            "Name",
+            "Role",
+            "Project",
+            "Email",
+            "Mobile Number",
+            "Status"
+          ],
+          "row_count": 1
+        }
+      ]
+    }
+  }
+]

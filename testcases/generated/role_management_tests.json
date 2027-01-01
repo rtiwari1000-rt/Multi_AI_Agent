@@ -1,0 +1,244 @@
+{
+    "module": "Role Management",
+    "test_cases": [
+        {
+            "test_case_id": "TC_MODULE_001",
+            "scenario": "Verify navigation to Role Management page from main menu",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "User has access to the main navigation menu"
+            ],
+            "steps": [
+                "Navigate to https://xeye-prod.ecxr",
+                "Click on 'Role Management' in the main navigation menu"
+            ],
+            "expected_result": "User is redirected to the Role Management page with title 'Gold Vault'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_002",
+            "scenario": "Verify presence of search input field for role name",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Locate the input field with placeholder 'Search roles...'"
+            ],
+            "expected_result": "Search input field is present and has the correct placeholder text",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_003",
+            "scenario": "Verify role table headers are correctly displayed",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the table headers"
+            ],
+            "expected_result": "Table headers display: 'Sr. No.', 'Role Name', 'description', 'Status', 'Action'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_004",
+            "scenario": "Verify table row count matches expected data",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Count the number of rows in the role table"
+            ],
+            "expected_result": "The table contains exactly 5 rows (as per discovered row_count)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_005",
+            "scenario": "Verify navigation to Gold Loan module via link",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Click on the link with href 'https://xeye-prod.ecxrnd.com/gold-loan'"
+            ],
+            "expected_result": "User is redirected to the Gold Loan module page",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_006",
+            "scenario": "Verify presence of 'Add New Role' button",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Locate the button labeled 'Add New Role'"
+            ],
+            "expected_result": "The 'Add New Role' button is visible and clickable",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_007",
+            "scenario": "Verify button text and label consistency",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the text of the button labeled 'superadmin@evolvecortex.com Super Admin s'"
+            ],
+            "expected_result": "Button text is correctly displayed as 'superadmin@evolvecortex.com Super Admin s'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_008",
+            "scenario": "Verify that empty or placeholder entries do not interfere with UI structure",
+            "test_type": "Negative",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Check for any empty or blank entries in the buttons or inputs"
+            ],
+            "expected_result": "Empty or blank entries do not cause layout or rendering issues",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_009",
+            "scenario": "Verify that search input field can be interacted with",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Click on the search input field with placeholder 'Search roles...'",
+                "Attempt to type a search term (e.g., 'Admin')"
+            ],
+            "expected_result": "The search input field is focusable and accepts input",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_010",
+            "scenario": "Verify that table action column contains expected action options",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the 'Action' column in the role table"
+            ],
+            "expected_result": "The 'Action' column contains visible action options (e.g., Edit, Delete, etc.)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": true
+        },
+        {
+            "test_case_id": "TC_MODULE_011",
+            "scenario": "Verify that role status column displays correct status values",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the 'Status' column in the role table"
+            ],
+            "expected_result": "Status values are correctly displayed (e.g., Active, Inactive)",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": true
+        },
+        {
+            "test_case_id": "TC_MODULE_012",
+            "scenario": "Verify that role description field is present and visible",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Locate the 'description' column in the role table"
+            ],
+            "expected_result": "The 'description' column is visible and contains role-specific text",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_013",
+            "scenario": "Verify that role name column displays role names correctly",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the 'Role Name' column in the role table"
+            ],
+            "expected_result": "Role names are correctly displayed in the table",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_014",
+            "scenario": "Verify that 'Sr. No.' column is correctly numbered",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in",
+                "Role Management page is loaded"
+            ],
+            "steps": [
+                "Navigate to Role Management page",
+                "Inspect the 'Sr. No.' column and verify row numbers"
+            ],
+            "expected_result": "Sr. No. column correctly numbers rows from 1 to 5",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        }
+    ]
+}

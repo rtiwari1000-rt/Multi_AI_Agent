@@ -1,0 +1,225 @@
+{
+    "module": "Dashboard",
+    "test_cases": [
+        {
+            "test_case_id": "TC_MODULE_001",
+            "scenario": "Verify correct page title and heading display on dashboard load",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Wait for the page to load completely",
+                "Verify the page title in the browser tab or header"
+            ],
+            "expected_result": "The page title should display as 'Gold Vault'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_002",
+            "scenario": "Verify navigation to Gold Loan module via link",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the first link with href: https://xeye-prod.ecxrnd.com/gold-loan",
+                "Click on the link"
+            ],
+            "expected_result": "The user should be redirected to https://xeye-prod.ecxrnd.com/gold-loan",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_003",
+            "scenario": "Verify navigation to Gold Loan module via second link",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the second link with href: https://xeye-prod.ecxrnd.com/gold-loan",
+                "Click on the link"
+            ],
+            "expected_result": "The user should be redirected to https://xeye-prod.ecxrnd.com/gold-loan",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_004",
+            "scenario": "Verify presence and visibility of table headers",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Wait for the table to load",
+                "Inspect the table headers"
+            ],
+            "expected_result": "The table should have the following headers: Project, Name, Site, Gate, Access Reason, Activity, Date & time, Granted",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_005",
+            "scenario": "Verify table row count and data presence",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Wait for the table to load",
+                "Count the number of rows in the table"
+            ],
+            "expected_result": "The table should contain exactly 1 row of data",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_006",
+            "scenario": "Verify button visibility and text content",
+            "test_type": "Positive",
+            "priority": "High",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Inspect all buttons on the page"
+            ],
+            "expected_result": "The following buttons should be visible: Dashboard, Projects, SOC, Staff Management, Activity Log, SOP Execution, Role Management, Temporary Staff request, and 'superadmin@evolvecortex.com Super Admin s'",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_007",
+            "scenario": "Verify button navigation to Activity Logs",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'Activity Log'",
+                "Click on the 'Activity Log' button"
+            ],
+            "expected_result": "The page should navigate to the Activity Logs section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_008",
+            "scenario": "Verify button navigation to Temporary Staff Request",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'Temporary Staff request'",
+                "Click on the 'Temporary Staff request' button"
+            ],
+            "expected_result": "The page should navigate to the Temporary Staff Request section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_009",
+            "scenario": "Verify button navigation to Role Management",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'Role Management'",
+                "Click on the 'Role Management' button"
+            ],
+            "expected_result": "The page should navigate to the Role Management section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_010",
+            "scenario": "Verify button navigation to SOP Execution",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'SOP Execution'",
+                "Click on the 'SOP Execution' button"
+            ],
+            "expected_result": "The page should navigate to the SOP Execution section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_011",
+            "scenario": "Verify button navigation to Staff Management",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'Staff Management'",
+                "Click on the 'Staff Management' button"
+            ],
+            "expected_result": "The page should navigate to the Staff Management section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_012",
+            "scenario": "Verify button navigation to Projects",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'Projects'",
+                "Click on the 'Projects' button"
+            ],
+            "expected_result": "The page should navigate to the Projects section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        },
+        {
+            "test_case_id": "TC_MODULE_013",
+            "scenario": "Verify button navigation to SOC",
+            "test_type": "Positive",
+            "priority": "Medium",
+            "preconditions": [
+                "User is logged in"
+            ],
+            "steps": [
+                "Open the Dashboard URL: https://xeye-prod.ecxrnd.com/gold-loan/dashboard",
+                "Locate the button labeled 'SOC'",
+                "Click on the 'SOC' button"
+            ],
+            "expected_result": "The page should navigate to the SOC section",
+            "execution_safety": "Read-only",
+            "business_rule_confirmation_required": false
+        }
+    ]
+}
